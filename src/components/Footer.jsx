@@ -1,10 +1,11 @@
 function Footer() {
-    return (
-        <footer>
-            <p>&copy; 2026 Finnegan McCarty. All rights reserved.</p>
-            <p>Email: obsoletevalue43@gmail.com</p>
-        </footer>
-    )
+  return (
+    <footer className="bg-rose-950 text-white p-6 text-center">
+      <p className="font-bold">Finnegan McCarty</p>
+      <p>s_finnegan.mccarty@ousd.org</p>
+      <a href="https://github.com/ObsoleteValueALT">GitHub</a>
+    </footer>
+  )
 }
 
-export default Footer;
+export default Footer
